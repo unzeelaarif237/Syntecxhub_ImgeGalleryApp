@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Hijab Gallery</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #E3FDF9;
+      color: #002F49;
+    }
+    header {
+      background: #002F49;
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 { text-align: center; margin-bottom: 20px; }
+    label { font-weight: bold; }
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0 20px;
+      border: 2px solid #002F49;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      background: #002F49;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+    button:hover { background: #01456d; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Contact Us</h1>
+</header>
+
+<div class="container">
+  <h2>Send Us a Message</h2>
+  <form>
+    <label>Your Name</label>
+    <input type="text" placeholder="Enter your name" required />
+
+    <label>Your Email</label>
+    <input type="email" placeholder="Enter your email" required />
+
+    <label>Message</label>
+    <textarea rows="6" placeholder="Write your message..." required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+</body>
+</html>
